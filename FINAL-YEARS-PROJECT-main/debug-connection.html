@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debug Connection</title>
+</head>
+<body>
+    <h1>Backend Connection Debug</h1>
+    <button onclick="testHealth()">Test Health</button>
+    <button onclick="testLogin()">Test Login</button>
+    <div id="output"></div>
+
+    <script>
+        const API_BASE_URL = 'http://localhost:5000/api';
+        
+        function log(message) {
+            const output = document.getElementById('output');
+            output.innerHTML += '<pre>' + new Date().toLocaleTimeString() + ': ' + message + '</pre>';
+        }
+
+        async function testHealth() {
+            log('Testing health endpoint...');
+            try {
+                const response = await fetch('http://localhost:5000/health');
+                const data = await response.json();
+                log('Health check SUCCESS: ' + JSON.stringify(data, null, 2));
+            } catch (error) {
+                log('Health check ERROR: ' + error.message);
+            }
+        }
+
+        async function testLogin() {
+            log('Testing login endpoint...');
+            try {
+                const response = await fetch(API_BASE_URL + '/auth/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        email: 'test@example.com',
+                        password: 'Test123456'
+                    })
+                });
+                
+                const data = await response.json();
+                log('Login response status: ' + response.status);
+                log('Login response data: ' + JSON.stringify(data, null, 2));
+                
+                if (data.success) {
+                    log('✅ Login SUCCESSFUL!');
+                } else {
+                    log('❌ Login FAILED: ' + data.message);
+                }
+            } catch (error) {
+                log('Login ERROR: ' + error.message);
+            }
+        }
+
+        // Auto-test on load
+        window.onload = function() {
+            log('Page loaded. Testing connection...');
+            testHealth();
+        };
+    </script>
+</body>
+</html>

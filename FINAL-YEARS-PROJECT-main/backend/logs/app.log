@@ -1,0 +1,85 @@
+[2026-03-18T19:01:24.074Z] INFO: 🚀 ServiceHub Backend started successfully
+[2026-03-18T19:01:24.089Z] INFO: 📍 Server running on port 5000
+[2026-03-18T19:01:24.090Z] INFO: � Health check: http://localhost:5000/health
+[2026-03-18T19:01:24.091Z] INFO: � API documentation: http://localhost:5000/api
+[2026-03-18T19:01:24.092Z] INFO: 🌍 Environment: development
+[2026-03-18T19:01:38.356Z] INFO: GET /health 200 - 7ms {"method":"GET","url":"/health","statusCode":200,"responseTime":7,"userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7920","ip":"::1"}
+[2026-03-18T19:02:07.651Z] INFO: User signup attempt {"email":"test@example.com","phone":"9876543210"}
+[2026-03-18T19:02:08.163Z] WARN: POST /api/auth/signup 500 - 537ms {"method":"POST","url":"/api/auth/signup","statusCode":500,"responseTime":537,"userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7920","ip":"::1"}
+[2026-03-18T19:03:03.110Z] INFO: 🚀 ServiceHub Backend started successfully
+[2026-03-18T19:03:03.112Z] INFO: 📍 Server running on port 5000
+[2026-03-18T19:03:03.113Z] INFO: � Health check: http://localhost:5000/health
+[2026-03-18T19:03:03.115Z] INFO: � API documentation: http://localhost:5000/api
+[2026-03-18T19:03:03.116Z] INFO: 🌍 Environment: development
+[2026-03-18T19:03:33.809Z] INFO: User signup attempt {"email":"test@example.com","phone":"9876543210"}
+[2026-03-18T19:03:34.291Z] INFO: AUTH: User registered successfully by user 69baf705092962c9181ee1a0 {"email":"test@example.com","phone":"9876543210","event":"User registered successfully","userId":"69baf705092962c9181ee1a0","type":"auth"}
+[2026-03-18T19:03:34.301Z] INFO: AUTH: User authenticated by user 69baf705092962c9181ee1a0 {"email":"test@example.com","method":"jwt","event":"User authenticated","userId":"69baf705092962c9181ee1a0","type":"auth"}
+[2026-03-18T19:03:34.310Z] INFO: POST /api/auth/signup 201 - 522ms {"method":"POST","url":"/api/auth/signup","statusCode":201,"responseTime":522,"userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7920","ip":"::1"}
+[2026-03-18T19:03:43.349Z] INFO: User login attempt {"email":"test@example.com"}
+[2026-03-18T19:03:43.791Z] INFO: AUTH: User logged in successfully by user 69baf705092962c9181ee1a0 {"email":"test@example.com","event":"User logged in successfully","userId":"69baf705092962c9181ee1a0","type":"auth"}
+[2026-03-18T19:03:43.795Z] INFO: AUTH: User authenticated by user 69baf705092962c9181ee1a0 {"email":"test@example.com","method":"jwt","event":"User authenticated","userId":"69baf705092962c9181ee1a0","type":"auth"}
+[2026-03-18T19:03:43.799Z] INFO: POST /api/auth/login 200 - 452ms {"method":"POST","url":"/api/auth/login","statusCode":200,"responseTime":452,"userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7920","ip":"::1"}
+[2026-03-18T19:04:33.352Z] INFO: User login attempt {"email":"test@example.com"}
+[2026-03-18T19:04:34.373Z] INFO: AUTH: User logged in successfully by user 69baf705092962c9181ee1a0 {"email":"test@example.com","event":"User logged in successfully","userId":"69baf705092962c9181ee1a0","type":"auth"}
+[2026-03-18T19:04:34.388Z] INFO: AUTH: User authenticated by user 69baf705092962c9181ee1a0 {"email":"test@example.com","method":"jwt","event":"User authenticated","userId":"69baf705092962c9181ee1a0","type":"auth"}
+[2026-03-18T19:04:34.403Z] INFO: POST /api/auth/login 200 - 1053ms {"method":"POST","url":"/api/auth/login","statusCode":200,"responseTime":1053,"userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7920","ip":"::1"}
+[2026-03-18T19:05:02.137Z] INFO: User login attempt {"email":"test@example.com"}
+[2026-03-18T19:05:02.920Z] INFO: AUTH: User logged in successfully by user 69baf705092962c9181ee1a0 {"email":"test@example.com","event":"User logged in successfully","userId":"69baf705092962c9181ee1a0","type":"auth"}
+[2026-03-18T19:05:02.926Z] INFO: AUTH: User authenticated by user 69baf705092962c9181ee1a0 {"email":"test@example.com","method":"jwt","event":"User authenticated","userId":"69baf705092962c9181ee1a0","type":"auth"}
+[2026-03-18T19:05:02.951Z] INFO: POST /api/auth/login 200 - 817ms {"method":"POST","url":"/api/auth/login","statusCode":200,"responseTime":817,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:05:10.861Z] INFO: User login attempt {"email":"test@example.com"}
+[2026-03-18T19:05:11.599Z] INFO: AUTH: User logged in successfully by user 69baf705092962c9181ee1a0 {"email":"test@example.com","event":"User logged in successfully","userId":"69baf705092962c9181ee1a0","type":"auth"}
+[2026-03-18T19:05:11.604Z] INFO: AUTH: User authenticated by user 69baf705092962c9181ee1a0 {"email":"test@example.com","method":"jwt","event":"User authenticated","userId":"69baf705092962c9181ee1a0","type":"auth"}
+[2026-03-18T19:05:11.611Z] INFO: POST /api/auth/login 200 - 751ms {"method":"POST","url":"/api/auth/login","statusCode":200,"responseTime":751,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:05:24.578Z] WARN: SECURITY: Rate limit exceeded {"ip":"::1","url":"/api/auth/login","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","type":"security","timestamp":"2026-03-18T19:05:24.578Z"}
+[2026-03-18T19:05:24.588Z] WARN: POST /api/auth/login 429 - 12ms {"method":"POST","url":"/api/auth/login","statusCode":429,"responseTime":12,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:05:58.569Z] INFO: GET /health 200 - 4ms {"method":"GET","url":"/health","statusCode":200,"responseTime":4,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:06:02.696Z] WARN: SECURITY: Rate limit exceeded {"ip":"::1","url":"/api/auth/login","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","type":"security","timestamp":"2026-03-18T19:06:02.696Z"}
+[2026-03-18T19:06:02.700Z] WARN: POST /api/auth/login 429 - 5ms {"method":"POST","url":"/api/auth/login","statusCode":429,"responseTime":5,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:06:05.017Z] INFO: GET /health 200 - 3ms {"method":"GET","url":"/health","statusCode":200,"responseTime":3,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:07:11.098Z] INFO: 🚀 ServiceHub Backend started successfully
+[2026-03-18T19:07:11.102Z] INFO: 📍 Server running on port 5000
+[2026-03-18T19:07:11.104Z] INFO: � Health check: http://localhost:5000/health
+[2026-03-18T19:07:11.105Z] INFO: � API documentation: http://localhost:5000/api
+[2026-03-18T19:07:11.106Z] INFO: 🌍 Environment: development
+[2026-03-18T19:07:19.351Z] INFO: User login attempt {"email":"test@example.com"}
+[2026-03-18T19:07:19.863Z] INFO: AUTH: User logged in successfully by user 69baf705092962c9181ee1a0 {"email":"test@example.com","event":"User logged in successfully","userId":"69baf705092962c9181ee1a0","type":"auth"}
+[2026-03-18T19:07:19.872Z] INFO: AUTH: User authenticated by user 69baf705092962c9181ee1a0 {"email":"test@example.com","method":"jwt","event":"User authenticated","userId":"69baf705092962c9181ee1a0","type":"auth"}
+[2026-03-18T19:07:19.879Z] INFO: POST /api/auth/login 200 - 546ms {"method":"POST","url":"/api/auth/login","statusCode":200,"responseTime":546,"userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.7920","ip":"::1"}
+[2026-03-18T19:07:27.987Z] WARN: SECURITY: 404 - Route not found {"ip":"::1","url":"/","method":"GET","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","type":"security","timestamp":"2026-03-18T19:07:27.987Z"}
+[2026-03-18T19:07:27.993Z] WARN: GET / 404 - 8ms {"method":"GET","url":"/","statusCode":404,"responseTime":8,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:07:28.206Z] WARN: SECURITY: 404 - Route not found {"ip":"::1","url":"/favicon.ico","method":"GET","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","type":"security","timestamp":"2026-03-18T19:07:28.206Z"}
+[2026-03-18T19:07:28.210Z] WARN: GET /favicon.ico 404 - 4ms {"method":"GET","url":"/favicon.ico","statusCode":404,"responseTime":4,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:08:28.387Z] INFO: User signup attempt {"email":"svivek7318@gmail.com","phone":"9153167088"}
+[2026-03-18T19:08:29.076Z] INFO: AUTH: User registered successfully by user 69baf82c29ec24ccaf4bf058 {"email":"svivek7318@gmail.com","phone":"9153167088","event":"User registered successfully","userId":"69baf82c29ec24ccaf4bf058","type":"auth"}
+[2026-03-18T19:08:29.091Z] INFO: AUTH: User authenticated by user 69baf82c29ec24ccaf4bf058 {"email":"svivek7318@gmail.com","method":"jwt","event":"User authenticated","userId":"69baf82c29ec24ccaf4bf058","type":"auth"}
+[2026-03-18T19:08:29.113Z] INFO: POST /api/auth/signup 201 - 749ms {"method":"POST","url":"/api/auth/signup","statusCode":201,"responseTime":749,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:11:06.549Z] INFO: User login attempt {"email":"svivek7318@gmail.com"}
+[2026-03-18T19:11:07.311Z] INFO: AUTH: User logged in successfully by user 69baf82c29ec24ccaf4bf058 {"email":"svivek7318@gmail.com","event":"User logged in successfully","userId":"69baf82c29ec24ccaf4bf058","type":"auth"}
+[2026-03-18T19:11:07.326Z] INFO: AUTH: User authenticated by user 69baf82c29ec24ccaf4bf058 {"email":"svivek7318@gmail.com","method":"jwt","event":"User authenticated","userId":"69baf82c29ec24ccaf4bf058","type":"auth"}
+[2026-03-18T19:11:07.346Z] INFO: POST /api/auth/login 200 - 802ms {"method":"POST","url":"/api/auth/login","statusCode":200,"responseTime":802,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:13:26.160Z] INFO: User login attempt {"email":"svivek7318@gmail.com"}
+[2026-03-18T19:13:27.155Z] WARN: SECURITY: Invalid password attempt {"userId":"69baf82c29ec24ccaf4bf058","email":"svivek7318@gmail.com","type":"security","timestamp":"2026-03-18T19:13:27.154Z"}
+[2026-03-18T19:13:27.214Z] WARN: POST /api/auth/login 401 - 1058ms {"method":"POST","url":"/api/auth/login","statusCode":401,"responseTime":1058,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:13:29.072Z] INFO: User login attempt {"email":"svivek7318@gmail.com"}
+[2026-03-18T19:13:29.801Z] WARN: SECURITY: Invalid password attempt {"userId":"69baf82c29ec24ccaf4bf058","email":"svivek7318@gmail.com","type":"security","timestamp":"2026-03-18T19:13:29.801Z"}
+[2026-03-18T19:13:29.840Z] WARN: POST /api/auth/login 401 - 770ms {"method":"POST","url":"/api/auth/login","statusCode":401,"responseTime":770,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:13:33.024Z] INFO: User login attempt {"email":"svivek7318@gmail.com"}
+[2026-03-18T19:13:33.254Z] INFO: User login attempt {"email":"svivek7318@gmail.com"}
+[2026-03-18T19:13:33.682Z] INFO: User login attempt {"email":"svivek7318@gmail.com"}
+[2026-03-18T19:13:34.559Z] WARN: SECURITY: Invalid password attempt {"userId":"69baf82c29ec24ccaf4bf058","email":"svivek7318@gmail.com","type":"security","timestamp":"2026-03-18T19:13:34.559Z"}
+[2026-03-18T19:13:34.576Z] WARN: POST /api/auth/login 401 - 1554ms {"method":"POST","url":"/api/auth/login","statusCode":401,"responseTime":1554,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:13:34.933Z] WARN: SECURITY: Invalid password attempt {"userId":"69baf82c29ec24ccaf4bf058","email":"svivek7318@gmail.com","type":"security","timestamp":"2026-03-18T19:13:34.933Z"}
+[2026-03-18T19:13:34.947Z] WARN: POST /api/auth/login 401 - 1698ms {"method":"POST","url":"/api/auth/login","statusCode":401,"responseTime":1698,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:13:35.178Z] WARN: SECURITY: Invalid password attempt {"userId":"69baf82c29ec24ccaf4bf058","email":"svivek7318@gmail.com","type":"security","timestamp":"2026-03-18T19:13:35.178Z"}
+[2026-03-18T19:13:35.192Z] WARN: POST /api/auth/login 401 - 1515ms {"method":"POST","url":"/api/auth/login","statusCode":401,"responseTime":1515,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:13:48.472Z] INFO: User login attempt {"email":"svivek7318@gmail.com"}
+[2026-03-18T19:13:49.243Z] WARN: SECURITY: Invalid password attempt {"userId":"69baf82c29ec24ccaf4bf058","email":"svivek7318@gmail.com","type":"security","timestamp":"2026-03-18T19:13:49.243Z"}
+[2026-03-18T19:13:49.255Z] WARN: POST /api/auth/login 401 - 785ms {"method":"POST","url":"/api/auth/login","statusCode":401,"responseTime":785,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:15:58.596Z] INFO: User login attempt {"email":"svivek7318@gmail.com"}
+[2026-03-18T19:15:59.603Z] INFO: AUTH: User logged in successfully by user 69baf82c29ec24ccaf4bf058 {"email":"svivek7318@gmail.com","event":"User logged in successfully","userId":"69baf82c29ec24ccaf4bf058","type":"auth"}
+[2026-03-18T19:15:59.611Z] INFO: AUTH: User authenticated by user 69baf82c29ec24ccaf4bf058 {"email":"svivek7318@gmail.com","method":"jwt","event":"User authenticated","userId":"69baf82c29ec24ccaf4bf058","type":"auth"}
+[2026-03-18T19:16:22.631Z] WARN: POST /api/auth/signup 400 - 32ms {"method":"POST","url":"/api/auth/signup","statusCode":400,"responseTime":32,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
+[2026-03-18T19:16:43.737Z] INFO: User login attempt {"email":"vs500509@gmail.com"}
+[2026-03-18T19:16:43.755Z] WARN: SECURITY: Login attempt with non-existent email {"email":"vs500509@gmail.com","type":"security","timestamp":"2026-03-18T19:16:43.755Z"}
+[2026-03-18T19:16:43.770Z] WARN: POST /api/auth/login 401 - 35ms {"method":"POST","url":"/api/auth/login","statusCode":401,"responseTime":35,"userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36","ip":"::1"}
